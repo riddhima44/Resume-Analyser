@@ -225,7 +225,7 @@ function Login() {
     return (
         <div className={Styles.container}>
             <div className={Styles.nav}>
-                <h1>Resume Analyser</h1>
+                <h1>Resume Analyser-updated by sneha</h1>
             </div>
             {!isemailverified ? <div className={Styles.logincontainer}>
                 <h1>{islogin ? "Login" : "Signup"}</h1>
