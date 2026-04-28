@@ -97,7 +97,7 @@ function Home(){
     return (
         <div className={Styles.container}>
             <div className={Styles.nav}>
-                <h1>Resume Analyser</h1>
+                <h1>Resume Analyser - updated by Riddhima</h1>
                 { ! islogged ?<Link to={"/login"}><button>Login</button></Link>: <h3 id="menu" onClick={toggle} className={Styles.profile}>{username[0].toUpperCase()}</h3>}
             </div>
            {isshow && islogged? <div id="menu" className={Styles.profilemenu}>
